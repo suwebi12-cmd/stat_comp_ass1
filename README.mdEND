@@ -1,0 +1,10 @@
+# THE FIRST GIT ASSIGNMENT
+## author suwebi ahmed
+
+END
+git add .
+git commit -m "my third commit"
+git log
+
+
+end
